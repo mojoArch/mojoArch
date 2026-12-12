@@ -2,7 +2,7 @@
 
 
 ### Software DEV
-- I’m currently working on Signalshark 
+- I’m currently working on my linux netwerk  
   
 - I'm currently learning **Python, PHP, LARAVEL, Javascript, KiCad, Blender**
 
