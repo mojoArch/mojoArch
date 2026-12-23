@@ -5,7 +5,7 @@
   
 - I'm currently learning **Python, PHP, LARAVEL, Javascript, KiCad, Blender**
 
-- How to reach me **nazli.eroglux@gmail.com**
+- How to reach me **nazli.eroglux@gmail.com **
 
 - All of my projects are available at  **[https://mrmojodev.nl](https://mrmojodev.nl)**
 
