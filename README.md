@@ -1,7 +1,7 @@
 # Hi 👋, I'm Nazli 
 
 ### Software DEV
-- I’m currently working on my linux netwerk  
+- I’m currently working on my own linux server  
   
 - I'm currently learning **Python, PHP, LARAVEL, Javascript, KiCad, Blender**
 
