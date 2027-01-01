@@ -1,4 +1,4 @@
-# Hi 👋, I'm Nazli 
+# Hi 👋, I'm Nazli :))
 
 ### Software DEV
 - I’m currently working on my own linux server  
@@ -7,7 +7,7 @@
 
 - How to reach me nazli.eroglux@gmail.com 
 
-- All of my projects are available at  **[https://mrmojodev.nl](https://mrmojodev.nl)**
+- My cv to learn more about me **[https://mrmojodev.nl](https://mrmojodev.nl)**
 
 - Know about my experiences **[https://drive.google.com/file/d/1lZxcpPamlX4atlcgSvWXe4QreZPeGvOj/view?usp=drive_link](https://drive.google.com/file/d/1lZxcpPamlX4atlcgSvWXe4QreZPeGvOj/view?usp=drive_link)**
 
